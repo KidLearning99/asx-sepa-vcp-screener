@@ -1,6 +1,6 @@
 {
   "about": "Analyst ratings found by web research for stocks that Yahoo Finance does not cover. Maintained by a weekly scheduled task; read by build_dashboard.py. n = number of analysts found (0 = searched, none found). rating: strong_buy | buy | hold | underperform | sell | null. checked = date researched; asOf = date of the newest analyst view found.",
-  "updated": "2026-11-27",
+  "updated": "2026-12-05",
   "stocks": {
     "ACL": {
       "checked": "2026-11-19",
@@ -62,35 +62,39 @@
       ]
     },
     "CWY": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-05",
       "n": 12,
       "rating": "buy",
       "tMean": 3.03,
       "tLow": 2.7,
       "tHigh": 3.25,
       "asOf": "2026-08",
-      "brokers": "Morgans, Jefferies, UBS, Jarden, Morgan Stanley",
-      "note": "Most brokers rate it Buy, with Morgan Stanley the main Hold, but the average target leaves little upside from the current price.",
+      "brokers": "Morgans",
+      "note": "S&P Global consensus via StockAnalysis is Buy from 12 analysts, and the average target is about level with the share price. Morgans kept its Buy rating and raised its target to A$2.93 in Aug 2026.",
       "sources": [
         {
-          "name": "StockAnalysis (S&P Global)",
+          "name": "StockAnalysis",
           "url": "https://stockanalysis.com/quote/asx/CWY/forecast/"
         }
       ]
     },
     "EVT": {
-      "checked": "2026-11-19",
-      "n": 6,
+      "checked": "2026-12-05",
+      "n": 5,
       "rating": "buy",
-      "tMean": 16.0,
-      "tLow": 13.7,
+      "tMean": 16.56,
+      "tLow": 15.6,
       "tHigh": 17.55,
-      "asOf": "2026-08",
-      "brokers": "Morgan Stanley, Jarden, Citi, Ord Minnett",
-      "note": "The brokers listed with recent actions all rate it Buy. The average target is a little above the current price.",
+      "asOf": "2026-12",
+      "brokers": "Ord Minnett",
+      "note": "TradingView's live consensus (viewed Dec 2026) is Buy, with 5 analysts giving targets and 6 ratings in the past 3 months. StockAnalysis (older snapshot) had 7 analysts averaging A$15.42.",
       "sources": [
         {
-          "name": "StockAnalysis (S&P Global)",
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-EVT/forecast"
+        },
+        {
+          "name": "StockAnalysis",
           "url": "https://stockanalysis.com/quote/asx/EVT/forecast/"
         }
       ]
@@ -141,23 +145,23 @@
       ]
     },
     "HCW": {
-      "checked": "2026-11-19",
-      "n": 6,
-      "rating": "buy",
-      "tMean": 0.93,
-      "tLow": 0.75,
+      "checked": "2026-12-05",
+      "n": 4,
+      "rating": "hold",
+      "tMean": 0.98,
+      "tLow": 0.85,
       "tHigh": 1.1,
-      "asOf": "2026-09",
-      "brokers": "Morgan Stanley, Bell Potter, Macquarie, Morgans",
-      "note": "Most brokers are positive on the REIT. Morgan Stanley is the exception, with an Underweight rating and a target of about the current price (Sep 2026). FNArena's consensus target is A$0.90.",
+      "asOf": "2026-12",
+      "brokers": "Macquarie, Morgans",
+      "note": "TradingView shows a Neutral consensus from 4 analysts over the past 3 months, with targets of A$0.85 to A$1.10. Macquarie recently raised its target to A$1.10.",
       "sources": [
         {
           "name": "TradingView",
           "url": "https://in.tradingview.com/symbols/ASX-HCW/forecast"
         },
         {
-          "name": "FNArena",
-          "url": "https://fnarena.com/stock-price-analysis/reits/HCW"
+          "name": "TradingView (overview)",
+          "url": "https://www.tradingview.com/symbols/ASX-HCW/"
         }
       ]
     },
@@ -408,6 +412,265 @@
         {
           "name": "TradingView",
           "url": "https://in.tradingview.com/symbols/ASX-XRF/forecast"
+        }
+      ]
+    },
+    "MYS": {
+      "checked": "2026-12-05",
+      "n": 2,
+      "rating": "buy",
+      "tMean": 5.31,
+      "tLow": 4.9,
+      "tHigh": 5.71,
+      "asOf": "2026-08",
+      "brokers": "Ord Minnett",
+      "note": "Investing.com shows two analysts (one Buy, one Hold) averaging A$5.31; Ord Minnett lifted its target to A$5.71 in Aug 2026. The share price (A$5.19) now sits just below the average target.",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/equities/mystate-consensus-estimates"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:mys/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/MYS/forecast/"
+        }
+      ]
+    },
+    "ANN": {
+      "checked": "2026-12-05",
+      "n": 11,
+      "rating": "hold",
+      "tMean": 39.73,
+      "tLow": 35.88,
+      "tHigh": 45.63,
+      "asOf": "2026-10",
+      "brokers": "UBS",
+      "note": "S&P Global consensus via StockAnalysis is Hold from 11 analysts, with the average target well below the current A$47.99 price. Most recent view: UBS held its Hold rating with a A$38.70 target in Oct 2026.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/ANN/forecast/"
+        }
+      ]
+    },
+    "MYX": {
+      "checked": "2026-12-05",
+      "n": 3,
+      "rating": "buy",
+      "tMean": 4.4,
+      "tLow": 3.65,
+      "tHigh": 5.34,
+      "asOf": "2026-11",
+      "brokers": "Ord Minnett",
+      "note": "These broker targets came before Gedeon Richter's A$6.40 cash scheme offer (mid-Nov 2026), and they now sit below the A$6.09 share price. Ord Minnett reiterated Buy at A$4.20 on 8 Nov 2026.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/MYX/forecast/"
+        },
+        {
+          "name": "Motley Fool AU",
+          "url": "https://www.fool.com.au/2026/11/17/mayne-shares-are-up-80-on-takeover-news-but-theres-still-money-to-be-made/"
+        }
+      ]
+    },
+    "REH": {
+      "checked": "2026-12-05",
+      "n": 10,
+      "rating": "hold",
+      "tMean": 17.75,
+      "tLow": 15.4,
+      "tHigh": 20.8,
+      "asOf": "2026-12",
+      "brokers": "Morgan Stanley",
+      "note": "TradingView's live consensus is Neutral, with 10 analysts giving targets. StockAnalysis's S&P Global snapshot is also Hold (14 analysts, A$16.36 average); Morgan Stanley stayed at Buy with A$19.20 in Aug 2026.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-REH/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/REH/forecast/"
+        }
+      ]
+    },
+    "SGLLV": {
+      "checked": "2026-12-05",
+      "n": 3,
+      "rating": "strong_buy",
+      "tMean": 17.27,
+      "tLow": 16.2,
+      "tHigh": 18.0,
+      "asOf": "2026-09",
+      "brokers": "Canaccord Genuity",
+      "note": "S&P Global consensus via StockAnalysis is Strong Buy from 3 analysts, although the page's ratings table only adds up to 2. Canaccord trimmed its target to A$17.60 in Sep 2026.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/SGLLV/forecast/"
+        }
+      ]
+    },
+    "BGA": {
+      "checked": "2026-12-05",
+      "n": 5,
+      "rating": "buy",
+      "tMean": 7.48,
+      "tLow": 6.7,
+      "tHigh": 8.08,
+      "asOf": "2026-12",
+      "brokers": "Morgans",
+      "note": "TradingView's live consensus is Buy, with 5 analysts giving targets. An older StockAnalysis snapshot showed 11 analysts averaging A$7.02; Morgans held its Hold rating at A$7.05 in Sep 2026.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-BGA/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/BGA/forecast/"
+        }
+      ]
+    },
+    "CDA": {
+      "checked": "2026-12-05",
+      "n": 8,
+      "rating": "buy",
+      "tMean": 75.25,
+      "tLow": 71.2,
+      "tHigh": 79.08,
+      "asOf": "2026-12",
+      "brokers": "Bell Potter",
+      "note": "TradingView's live consensus is Buy, with 8 analysts' targets averaging A$75.25. StockAnalysis's Sep 2026 snapshot (9 analysts, A$49.96 average) looks out of date after the share price rose.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-CDA/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/CDA/forecast/"
+        }
+      ]
+    },
+    "MFF": {
+      "checked": "2026-12-05",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No sell-side coverage found for this listed investment company. TipRanks lists only AI-generated entries, and Investing.com shows no analyst targets.",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:mff/forecast"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://au.investing.com/equities/magellan-flagship-closed-consensus-estimates"
+        }
+      ]
+    },
+    "PPT": {
+      "checked": "2026-12-05",
+      "n": 5,
+      "rating": "hold",
+      "tMean": 20.53,
+      "tLow": 19.5,
+      "tHigh": 23.3,
+      "asOf": "2026-08",
+      "brokers": "Macquarie",
+      "note": "S&P Global consensus via StockAnalysis is Hold from 5 analysts. Macquarie stayed at Buy but cut its target to A$23.30 in Aug 2026.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/PPT/forecast/"
+        }
+      ]
+    },
+    "SGR": {
+      "checked": "2026-12-05",
+      "n": 2,
+      "rating": "underperform",
+      "tMean": 0.12,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": "2026-12",
+      "note": "MarketScreener's consensus is Underperform from 2 analysts, with a single A$0.12 target that TradingView also shows (1 analyst). TipRanks has no human analyst targets; the named broker calls on MarketScreener date from 2024 and are not counted.",
+      "sources": [
+        {
+          "name": "MarketScreener",
+          "url": "https://ca.marketscreener.com/quote/stock/THE-STAR-ENTERTAINMENT-GR-24924097/consensus/"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-SGR/forecast"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:sgr/forecast"
+        }
+      ]
+    },
+    "SHA": {
+      "checked": "2026-12-05",
+      "n": 5,
+      "rating": "strong_buy",
+      "tMean": 9.06,
+      "tLow": 8.25,
+      "tHigh": 9.8,
+      "asOf": "2026-10",
+      "brokers": "Morgans",
+      "note": "S&P Global consensus via StockAnalysis is Strong Buy from 5 analysts. Morgans reiterated Buy and lifted its target to A$9.06 on 30 Oct 2026.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/SHA/forecast/"
+        }
+      ]
+    },
+    "SOL": {
+      "checked": "2026-12-05",
+      "n": 2,
+      "rating": "underperform",
+      "tMean": 41.25,
+      "tLow": 38.5,
+      "tHigh": 44.0,
+      "asOf": "2026-12",
+      "brokers": "Jefferies, Jarden",
+      "note": "MarketScreener's consensus is Underperform from 2 analysts, averaging about 16% below the A$48.91 price. TradingView confirms 2 ratings in the past 3 months but only one target (A$43.15).",
+      "sources": [
+        {
+          "name": "MarketScreener",
+          "url": "https://www.marketscreener.com/quote/stock/WASHINGTON-H-SOUL-PATTIN-6492057/consensus/"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-SOL/forecast"
+        }
+      ]
+    },
+    "LAU": {
+      "checked": "2026-12-05",
+      "n": 3,
+      "rating": "strong_buy",
+      "tMean": 0.95,
+      "tLow": 0.8,
+      "tHigh": 1.04,
+      "asOf": "2026-08",
+      "brokers": "Shaw and Partners",
+      "note": "S&P Global consensus via StockAnalysis is Strong Buy from 3 analysts. Shaw and Partners rated it Buy with a A$1.00 target in Aug 2026.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/LAU/forecast/"
         }
       ]
     }
