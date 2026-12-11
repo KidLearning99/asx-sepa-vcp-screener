@@ -1,6 +1,6 @@
 {
   "about": "Analyst ratings found by web research for stocks that Yahoo Finance does not cover. Maintained by a weekly scheduled task; read by build_dashboard.py. n = number of analysts found (0 = searched, none found). rating: strong_buy | buy | hold | underperform | sell | null. checked = date researched; asOf = date of the newest analyst view found.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "stocks": {
     "ACL": {
       "checked": "2026-11-19",
@@ -253,27 +253,27 @@
       ]
     },
     "PWH": {
-      "checked": "2026-11-27",
+      "checked": "2026-12-12",
       "n": 9,
       "rating": "buy",
       "tMean": 12.11,
       "tLow": 9.8,
       "tHigh": 13.2,
-      "asOf": "2026-08",
-      "brokers": "UBS, MA Financial, Bell Potter, Morgan Stanley, Morgans",
-      "note": "A marginal Buy: MarketScreener and TradingView lean positive, but StockAnalysis shows Hold and several brokers cut to Hold in August 2026.",
+      "asOf": "2026-10",
+      "brokers": "Morgans, MA Financial, Canaccord Genuity, UBS, Bell Potter, Morgan Stanley, Jarden, Goldman Sachs",
+      "note": "MarketScreener's consensus is Outperform from nine analysts, with an average of A$12.11. The split is close: in October 2026, Morgans, MA Financial and Canaccord rated Buy while UBS and Bell Potter rated Hold. The share price is now above the average target.",
       "sources": [
         {
           "name": "MarketScreener",
           "url": "https://ca.marketscreener.com/quote/stock/PWR-HOLDINGS-LIMITED-24827087/consensus/"
         },
         {
-          "name": "TradingView",
-          "url": "https://www.tradingview.com/symbols/ASX-PWH/forecast"
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:pwh/forecast"
         },
         {
-          "name": "StockAnalysis",
-          "url": "https://stockanalysis.com/quote/asx/PWH/forecast/"
+          "name": "FNArena",
+          "url": "https://fnarena.com/stock-price-analysis/sector/PWH"
         }
       ]
     },
@@ -396,18 +396,23 @@
       ]
     },
     "XRF": {
-      "checked": "2026-11-27",
+      "checked": "2026-12-12",
       "n": 2,
       "rating": "strong_buy",
       "tMean": 2.31,
       "tLow": 2.25,
       "tHigh": 2.37,
       "asOf": "2026-11",
-      "note": "Just two analysts cover XRF, and both are rated Strong Buy in the November 2026 period. TradingView's figures are almost the same, with a 2.30 average and a 2.26 to 2.34 range.",
+      "brokers": "BMO Capital, Canaccord Genuity",
+      "note": "S&P Global data on StockAnalysis puts both analysts at Strong Buy in November 2026, and TipRanks lists both firms as Buy. BMO started coverage at A$2.25 in November. The share price is already at the low end of the target range.",
       "sources": [
         {
           "name": "StockAnalysis",
           "url": "https://stockanalysis.com/quote/asx/XRF/forecast/"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:xrf/forecast"
         },
         {
           "name": "TradingView",
@@ -671,6 +676,144 @@
         {
           "name": "StockAnalysis",
           "url": "https://stockanalysis.com/quote/asx/LAU/forecast/"
+        }
+      ]
+    },
+    "MSV": {
+      "checked": "2026-12-12",
+      "n": 2,
+      "rating": "buy",
+      "tMean": 0.89,
+      "tLow": 0.8,
+      "tHigh": 0.98,
+      "asOf": "2026-10",
+      "brokers": "Morgans (second analyst not named)",
+      "note": "TradingView shows two current targets averaging A$0.89 (0.80 to 0.98). The only broker named is Morgans, which moved to Buy with a A$0.80 target in October 2026. TipRanks and Investing.com list only that single A$0.80 view.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-MSV/forecast"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:msv/forecast"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://au.investing.com/equities/drill-torque-ltd-consensus-estimates"
+        }
+      ]
+    },
+    "AVH": {
+      "checked": "2026-12-12",
+      "n": 3,
+      "rating": "buy",
+      "tMean": 5.65,
+      "tLow": 5.0,
+      "tHigh": null,
+      "asOf": "2026-11",
+      "brokers": "Canaccord Genuity, Morgans, Bell Potter",
+      "note": "FNArena tracks three ASX brokers with an average target of A$5.65. Canaccord has a Buy at A$5.92 and Bell Potter is also positive, while Morgans moved up from Sell to Hold at A$5.00 in November 2026. TradingView shows a 6.10 figure from 7 analysts but no currency or range, so it was not used.",
+      "sources": [
+        {
+          "name": "FNArena",
+          "url": "https://fnarena.com/stock-price-analysis/pharmaceuticals-biotech-lifesciences/AVH"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-AVH/forecast"
+        }
+      ]
+    },
+    "CPU": {
+      "checked": "2026-12-12",
+      "n": 5,
+      "rating": "hold",
+      "tMean": 43.24,
+      "tLow": 37.0,
+      "tHigh": 46.0,
+      "asOf": "2026-11",
+      "brokers": "Macquarie, UBS, Ord Minnett, Jarden, Citi",
+      "note": "Five brokers updated in November 2026: four rate Hold and Jarden rates Sell, with targets between A$37 and A$46. The share price is above every target. MarketScreener and StockAnalysis also show a Hold consensus from about 10 analysts.",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:cpu/forecast"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://ca.marketscreener.com/quote/stock/COMPUTERSHARE-LIMITED-6491396/consensus/"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/CPU/forecast/"
+        }
+      ]
+    },
+    "DTL": {
+      "checked": "2026-12-12",
+      "n": 7,
+      "rating": "hold",
+      "tMean": 13.78,
+      "tLow": 10.8,
+      "tHigh": 15.5,
+      "asOf": "2026-11",
+      "brokers": "Morgan Stanley, UBS, Jarden, Goldman Sachs, Morgans, Macquarie, Canaccord Genuity",
+      "note": "Six of the seven brokers rate Hold and Macquarie rates Sell. Targets were raised in October and November 2026, but the stock is still above the highest one (A$15.50).",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:dtl/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/DTL/forecast/"
+        }
+      ]
+    },
+    "GNG": {
+      "checked": "2026-12-12",
+      "n": 1,
+      "rating": "buy",
+      "tMean": 5.85,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "brokers": null,
+      "note": "Investing.com shows a single analyst at Buy with a A$5.85 target, which is well below the share price, but gives no date or broker name. TradingView shows one undated A$8.00 target instead, and TipRanks lists no human analysts.",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://au.investing.com/equities/gr-engineering-services-ltd-consensus-estimates"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-GNG/forecast"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:gng/forecast"
+        }
+      ]
+    },
+    "NWS": {
+      "checked": "2026-12-12",
+      "n": 3,
+      "rating": "strong_buy",
+      "tMean": 55.92,
+      "tLow": 47.75,
+      "tHigh": 60.0,
+      "asOf": "2026-11",
+      "brokers": "Macquarie, Ord Minnett, UBS",
+      "note": "Three brokers reaffirmed Buy on the ASX line in November 2026, with AUD targets of A$47.75 to A$60. Older Buy calls from RBC and J.P. Morgan sit at about A$50. MarketScreener's Buy consensus from nine analysts is quoted in USD only.",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:nws/forecast"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://ca.marketscreener.com/quote/stock/NEWS-CORPORATION-105515504/consensus/"
         }
       ]
     }
