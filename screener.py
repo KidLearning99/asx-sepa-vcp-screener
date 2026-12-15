@@ -1,4 +1,5 @@
 import yfinance as yf
+import value   # Graham valuation, Buffett checks, Buffett Indicator
 import decision
 import json, os, time, requests, random
 from datetime import date, datetime
@@ -24,6 +25,7 @@ FALLBACK_FILE   = "data/asx_universe.txt"
 
 # ASX directory metadata per ticker, used when Yahoo's t.info is throttled.
 UNIVERSE_META = {}
+UNIVERSE_TOTAL_CAP = 0.0   # sum of every domestic ASX company's market cap
 
 def get_all_asx_tickers():
     """
@@ -59,6 +61,10 @@ def get_all_asx_tickers():
 
         if cap_col:
             df[cap_col] = pd.to_numeric(df[cap_col], errors="coerce").fillna(0)
+            # Whole-market value for the Buffett Indicator, before the size filter
+            global UNIVERSE_TOTAL_CAP
+            _dom = ~df[name_col].apply(value.is_foreign_name) if name_col else df[cap_col] >= 0
+            UNIVERSE_TOTAL_CAP = float(df.loc[_dom, cap_col].sum())
             before = len(df)
             df = df[df[cap_col] >= MIN_MARKET_CAP]
             print(f"Market cap pre-filter: {len(df)}/{before} above "
@@ -768,6 +774,16 @@ def enrich_stock(r):
         except Exception:
             pass
 
+        # Graham valuation and Buffett quality checks (value.py)
+        try:
+            try:
+                _inc = t.income_stmt   # annual: EPS history, net income, EBIT, interest
+            except Exception:
+                _inc = None
+            r["value"] = value.stock_value(inf2, _inc, r.get("price"), VALUE_Y)
+        except Exception as _ve:
+            print(f"  value {ticker}: {type(_ve).__name__}: {_ve}")
+
         # Calendar (inline)
         try:
             today = today_melb()
@@ -894,6 +910,9 @@ def fetch_all():
             candidates.append(r)
     print(f"Passed SEPA filters: {len(candidates)} stocks — now enriching with metadata...")
 
+    global VALUE_Y
+    VALUE_Y = value.aaa_yield("AU")
+    print(f"Graham bond yield: {VALUE_Y}")
     # Step 3: enrich passing stocks with t.info (parallel, but only ~candidates)
     results = []
     with ThreadPoolExecutor(max_workers=8) as ex:
@@ -924,7 +943,7 @@ def fetch_all():
             r["decision"] = None
     bt = decision.backtest(hist_map, SPY_CLOSE, min_adv=MIN_ADV)
     print(f"Backtest of the BUY rule: {bt}")
-    META = {"market": market, "backtest": bt}
+    META = {"market": market, "backtest": bt, "valueY": VALUE_Y, "buffett": value.buffett_local("AU", UNIVERSE_TOTAL_CAP, "all ASX-listed companies in the ASX directory, excluding foreign-incorporated listings (Inc, PLC, Corp...)")}
     from collections import Counter
     print("Decisions:", dict(Counter((r.get("decision") or {}).get("action") for r in results)))
 
@@ -932,6 +951,7 @@ def fetch_all():
     return results
 
 META = {}
+VALUE_Y = {}
 
 # Deployment is handled by GitHub Pages via the workflow — no publish function needed.
 
