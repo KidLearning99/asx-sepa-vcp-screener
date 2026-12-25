@@ -1,6 +1,6 @@
 {
   "about": "Analyst ratings found by web research for stocks that Yahoo Finance does not cover. Maintained by a weekly scheduled task; read by build_dashboard.py. n = number of analysts found (0 = searched, none found). rating: strong_buy | buy | hold | underperform | sell | null. checked = date researched; asOf = date of the newest analyst view found.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-26",
   "stocks": {
     "ACL": {
       "checked": "2026-11-19",
@@ -62,19 +62,23 @@
       ]
     },
     "CWY": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 12,
       "rating": "buy",
       "tMean": 3.03,
       "tLow": 2.7,
       "tHigh": 3.25,
       "asOf": "2026-08",
-      "brokers": "Morgans",
-      "note": "S&P Global consensus via StockAnalysis is Buy from 12 analysts, and the average target is about level with the share price. Morgans kept its Buy rating and raised its target to A$2.93 in Aug 2026.",
+      "brokers": "Morgans, Jefferies, UBS, Jarden, Morgan Stanley",
+      "note": "The S&P consensus of 12 analysts is Buy, with the average target roughly equal to the share price; most recent broker calls were Buy, with Morgan Stanley at Hold. TradingView's narrower 3-month sample is Neutral with a A$3.07 average from 5 targets.",
       "sources": [
         {
           "name": "StockAnalysis",
           "url": "https://stockanalysis.com/quote/asx/CWY/forecast/"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-CWY/forecast"
         }
       ]
     },
@@ -100,22 +104,26 @@
       ]
     },
     "EWC": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 0,
       "rating": null,
       "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "note": "No sell-side analyst coverage or price targets were found for this stock.",
+      "note": "No current sell-side ratings or price targets were found; Alpha Spread lists no analyst targets for the stock.",
       "sources": [
+        {
+          "name": "Alpha Spread",
+          "url": "https://www.alphaspread.com/security/asx/ewc/analyst-estimates"
+        },
         {
           "name": "Simply Wall St",
           "url": "https://simplywall.st/stocks/au/utilities/asx-ewc/energy-world-shares/future"
         },
         {
-          "name": "Alpha Spread",
-          "url": "https://www.alphaspread.com/security/asx/ewc/analyst-estimates"
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:ewc/stock-analysis"
         }
       ]
     },
@@ -463,23 +471,27 @@
       ]
     },
     "MYX": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 3,
       "rating": "buy",
-      "tMean": 4.4,
-      "tLow": 3.65,
-      "tHigh": 5.34,
+      "tMean": 6.4,
+      "tLow": 6.4,
+      "tHigh": 6.4,
       "asOf": "2026-11",
-      "brokers": "Ord Minnett",
-      "note": "These broker targets came before Gedeon Richter's A$6.40 cash scheme offer (mid-Nov 2026), and they now sit below the A$6.09 share price. Ord Minnett reiterated Buy at A$4.20 on 8 Nov 2026.",
+      "brokers": "Ord Minnett, Canaccord Genuity",
+      "note": "Mayne is subject to Gedeon Richter's A$6.40 cash scheme offer, and TradingView now shows all three analyst targets at the A$6.40 offer price. The Buy rating is the last published S&P consensus, set before the bid; earlier pre-offer targets averaged A$4.40.",
       "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-MYX/forecast-price-target/"
+        },
         {
           "name": "StockAnalysis",
           "url": "https://stockanalysis.com/quote/asx/MYX/forecast/"
         },
         {
-          "name": "Motley Fool AU",
-          "url": "https://www.fool.com.au/2026/11/17/mayne-shares-are-up-80-on-takeover-news-but-theres-still-money-to-be-made/"
+          "name": "Kalkine",
+          "url": "https://kalkine.com.au/stock-analysis/healthcare/mayne-pharma-asxmyx-gedeon-richter-scheme-and-international-sale"
         }
       ]
     },
@@ -601,26 +613,27 @@
       ]
     },
     "SGR": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 2,
       "rating": "underperform",
-      "tMean": 0.12,
-      "tLow": null,
-      "tHigh": null,
+      "tMean": 0.11,
+      "tLow": 0.09,
+      "tHigh": 0.12,
       "asOf": "2026-12",
-      "note": "MarketScreener's consensus is Underperform from 2 analysts, with a single A$0.12 target that TradingView also shows (1 analyst). TipRanks has no human analyst targets; the named broker calls on MarketScreener date from 2024 and are not counted.",
+      "brokers": "Jefferies",
+      "note": "TradingView has 2 analysts rating within the last 3 months, with a A$0.11 mean target (A$0.09-0.12). The earlier MarketScreener consensus was Underperform. The targets are about half the current A$0.21 price, so they may not yet reflect the recent rally. The MarketScreener page could not be opened this time.",
       "sources": [
-        {
-          "name": "MarketScreener",
-          "url": "https://ca.marketscreener.com/quote/stock/THE-STAR-ENTERTAINMENT-GR-24924097/consensus/"
-        },
         {
           "name": "TradingView",
           "url": "https://www.tradingview.com/symbols/ASX-SGR/forecast"
         },
         {
-          "name": "TipRanks",
-          "url": "https://www.tipranks.com/stocks/au:sgr/forecast"
+          "name": "AlphaSpread",
+          "url": "https://www.alphaspread.com/security/asx/sgr/analyst-estimates"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://ca.marketscreener.com/quote/stock/THE-STAR-ENTERTAINMENT-GR-24924097/consensus/"
         }
       ]
     },
@@ -814,6 +827,291 @@
         {
           "name": "MarketScreener",
           "url": "https://ca.marketscreener.com/quote/stock/NEWS-CORPORATION-105515504/consensus/"
+        }
+      ]
+    },
+    "BSL": {
+      "checked": "2026-12-26",
+      "n": 13,
+      "rating": "buy",
+      "tMean": 37.18,
+      "tLow": 32.6,
+      "tHigh": 40.0,
+      "asOf": "2026-10",
+      "brokers": "RBC Capital, Jarden, Macquarie, Ord Minnett, Morgan Stanley",
+      "note": "TradingView shows a Buy consensus from 13 analysts with a mean target of about A$37.2. An older StockAnalysis (S&P Global) snapshot had the same 13 analysts but a lower A$35.14 mean; the newest dated broker call there is RBC in Oct 2026.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-BSL/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/BSL/forecast/"
+        }
+      ]
+    },
+    "CLV": {
+      "checked": "2026-12-26",
+      "n": 2,
+      "rating": "buy",
+      "tMean": 1.32,
+      "tLow": 1.17,
+      "tHigh": 1.46,
+      "asOf": "2026-07",
+      "brokers": "PAC Partners",
+      "note": "Coverage is thin. StockAnalysis (S&P Global) has 2 analysts at Buy with a A$1.32 mean; the only named call is PAC Partners starting at Buy with a A$1.28 target in Jul 2026. Other sites disagree: AlphaSpread shows a A$1.74 mean from 3 analysts and TradingView shows a A$1.17-1.74 range. The share price is now above the S&P mean.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/CLV/forecast/"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/AU:CLV/forecast"
+        },
+        {
+          "name": "AlphaSpread",
+          "url": "https://www.alphaspread.com/security/asx/clv/analyst-estimates"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-CLV"
+        }
+      ]
+    },
+    "IPG": {
+      "checked": "2026-12-26",
+      "n": 5,
+      "rating": "buy",
+      "tMean": 6.75,
+      "tLow": 6.15,
+      "tHigh": 7.1,
+      "asOf": "2026-11",
+      "brokers": "MA Financial, Bell Potter, Shaw and Partners, PAC Partners, Taylor Collison",
+      "note": "There is a Buy consensus from 5 analysts with targets of A$6.15-7.10, mostly updated in late Nov 2026. PAC Partners is the one Hold. TradingView shows almost the same mean of A$6.76 from 4 analysts.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/IPG/forecast/"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-IPG/forecast"
+        }
+      ]
+    },
+    "DDR": {
+      "checked": "2026-12-26",
+      "n": 8,
+      "rating": "buy",
+      "tMean": 16.19,
+      "tLow": 14.65,
+      "tHigh": 18.0,
+      "asOf": "2026-11",
+      "brokers": "UBS, Ord Minnett, Jarden, Morgan Stanley, J.P. Morgan",
+      "note": "There is a Buy consensus from 8 analysts with a mean target near A$16.2. The recent calls split between Buy (Jarden, Morgan Stanley, JPM) and Hold (UBS, Ord Minnett). TradingView's 3 most recent forecasts cluster around A$16.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/DDR/forecast/"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-DDR/forecast"
+        }
+      ]
+    },
+    "KGN": {
+      "checked": "2026-12-26",
+      "n": 3,
+      "rating": "hold",
+      "tMean": 5.7,
+      "tLow": 3.6,
+      "tHigh": 7.5,
+      "asOf": "2026-12",
+      "brokers": "Canaccord Genuity, Bell Potter, Jarden",
+      "note": "Views are split: Canaccord is at Buy (A$7.50), Bell Potter at Hold (A$4.60, Dec 2026) and Jarden at Sell/Reduce, so I treat the consensus as Hold. TradingView's 3-analyst mean is A$5.70. S&P Global data on StockAnalysis labelled the stock Buy with a A$5.96 mean from 5 analysts, but that was as of Aug 2026.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-KGN/forecast"
+        },
+        {
+          "name": "FNArena",
+          "url": "https://fnarena.com/stock-price-analysis/retailing/KGN"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/KGN/forecast/"
+        }
+      ]
+    },
+    "NEU": {
+      "checked": "2026-12-26",
+      "n": 6,
+      "rating": "strong_buy",
+      "tMean": 26.58,
+      "tLow": 24.7,
+      "tHigh": 29.7,
+      "asOf": "2026-09",
+      "brokers": "Ord Minnett, Canaccord Genuity, Jefferies, Bell Potter, Macquarie",
+      "note": "All 6 covering analysts are positive, and TradingView labels the consensus Strong Buy with a mean target of about A$26.6. StockAnalysis has similar figures (A$26.03 mean); its newest dated call is Ord Minnett in Sep 2026.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-NEU/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/NEU/forecast/"
+        }
+      ]
+    },
+    "EQT": {
+      "checked": "2026-12-26",
+      "n": 2,
+      "rating": "hold",
+      "tMean": 21.55,
+      "tLow": 21.05,
+      "tHigh": 22.05,
+      "asOf": "2026-12",
+      "brokers": "Ord Minnett, Canaccord Genuity",
+      "note": "Both brokers that updated in early Dec 2026 rate it Hold: Ord Minnett cut its target to A$21.05 and Canaccord is at A$22.05. The wider S&P consensus on StockAnalysis is also Hold, with a A$23.07 mean from 4 analysts.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-EQT/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/EQT/forecast/"
+        }
+      ]
+    },
+    "BOQ": {
+      "checked": "2026-12-26",
+      "n": 14,
+      "rating": "sell",
+      "tMean": 6.15,
+      "tLow": 5.3,
+      "tHigh": 6.8,
+      "asOf": "2026-12",
+      "brokers": "Ord Minnett, Morgan Stanley, Citi, Morgans, J.P. Morgan, Jefferies, Macquarie, UBS",
+      "note": "TradingView and StockAnalysis both label the consensus Sell. Of the 8 named calls since Oct 2026, 4 are Sell and 4 are Hold. The mean target of about A$6.15 and even the highest target (A$6.80) are below the current A$7.04 price.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-BOQ/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/BOQ/ratings/"
+        }
+      ]
+    },
+    "BRI": {
+      "checked": "2026-12-26",
+      "n": 3,
+      "rating": "buy",
+      "tMean": 1.6,
+      "tLow": 1.5,
+      "tHigh": 1.7,
+      "asOf": "2026-08",
+      "brokers": "MA Financial, Ord Minnett, Taylor Collison",
+      "note": "All three covering brokers rate it Buy, and the average target sits just under the share price. StockAnalysis labels the S&P consensus Strong Buy while MarketScreener shows Buy; the latest target moves date from late Aug 2026.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/BRI/forecast/"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://www.marketscreener.com/quote/stock/BIG-RIVER-INDUSTRIES-LIMI-34460210/consensus/"
+        }
+      ]
+    },
+    "CQR": {
+      "checked": "2026-12-26",
+      "n": 11,
+      "rating": "buy",
+      "tMean": 4.36,
+      "tLow": 3.74,
+      "tHigh": 4.8,
+      "asOf": "2026-11",
+      "brokers": "Macquarie, Citi, Morgan Stanley, UBS, Ord Minnett",
+      "note": "MarketScreener's 11-analyst consensus is Outperform, with the mean target only slightly above the current price after the stock's rally. Opinions are split: Macquarie and Citi are Buy, while UBS, Morgan Stanley and Ord Minnett sit at Hold, and UBS trimmed its target to A$3.90 in Nov.",
+      "sources": [
+        {
+          "name": "MarketScreener",
+          "url": "https://ca.marketscreener.com/quote/stock/CHARTER-HALL-RETAIL-REIT-6492239/consensus/"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/CQR/forecast/"
+        }
+      ]
+    },
+    "MND": {
+      "checked": "2026-12-26",
+      "n": 14,
+      "rating": "hold",
+      "tMean": 32.3,
+      "tLow": 26.4,
+      "tHigh": 38.5,
+      "asOf": "2026-12",
+      "brokers": "Macquarie, Ord Minnett, J.P. Morgan, Jarden, Bell Potter",
+      "note": "TradingView's consensus from the last three months is Neutral, with 14 targets averaging A$32.30, a bit below the share price. The older S&P figures on StockAnalysis (Sep 2026) were also Hold, averaging A$29.45.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-MND/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/MND/forecast/"
+        }
+      ]
+    },
+    "QBE": {
+      "checked": "2026-12-26",
+      "n": 11,
+      "rating": "buy",
+      "tMean": 26.52,
+      "tLow": 18.5,
+      "tHigh": 29.5,
+      "asOf": "2026-12",
+      "brokers": "Jarden, Jefferies, Ord Minnett, UBS, Macquarie",
+      "note": "The S&P consensus of 11 analysts is Buy, but the average target is below the current share price. Recent calls are mixed: Macquarie and Ord Minnett Buy, UBS and Jefferies Hold, and Jarden Sell at A$24.20 (9 Dec 2026).",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/QBE/forecast/"
+        }
+      ]
+    },
+    "MMA": {
+      "checked": "2026-12-26",
+      "n": 2,
+      "rating": "buy",
+      "tMean": 0.72,
+      "tLow": 0.66,
+      "tHigh": 0.77,
+      "asOf": "2026-10",
+      "brokers": "Bell Potter, Morgans",
+      "note": "Bell Potter and Morgans both rate it Buy, but those targets were set before Kinterra's recommended A$0.63 all-cash takeover offer on 4 Dec 2026. Kinterra now holds a majority stake, and the shares trade at the offer price.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/MMA/forecast/"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com.au/news/announcements/maronan-metals-recommends-a063-all-cash-takeover-offer-from-kinterra-implying-a243-million-equity-value"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com.au/news/announcements/kinterra-acquires-5174-majority-interest-in-maronan-metals-via-a063-cash-offer"
         }
       ]
     }
