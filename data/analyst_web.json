@@ -1,25 +1,279 @@
 {
   "about": "Analyst ratings found by web research for stocks that Yahoo Finance does not cover. Maintained by a weekly scheduled task; read by build_dashboard.py. n = number of analysts found (0 = searched, none found). rating: strong_buy | buy | hold | underperform | sell | null. checked = date researched; asOf = date of the newest analyst view found.",
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "stocks": {
+    "ALL": {
+      "checked": "2027-01-02",
+      "n": 17,
+      "rating": "buy",
+      "tMean": 71.86,
+      "tLow": 67.3,
+      "tHigh": 76.9,
+      "asOf": "2026-12",
+      "brokers": "Morgans, Jarden, UBS, Macquarie, Morgan Stanley, Bell Potter, Ord Minnett, Citi, RBC Capital, Jefferies",
+      "note": "TradingView shows a Buy consensus with 17 price targets averaging A$71.86, close to the current price. On TipRanks most recent calls are Buy, but Morgans moved to Hold at A$70 in mid-December 2026.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-ALL/forecast"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:all/forecast"
+        }
+      ]
+    },
+    "ASX": {
+      "checked": "2027-01-02",
+      "n": 13,
+      "rating": "hold",
+      "tMean": 62.47,
+      "tLow": 53.0,
+      "tHigh": 80.0,
+      "asOf": "2026-12",
+      "brokers": "Jarden, UBS, Ord Minnett, Macquarie, Citi, RBC Capital, Morningstar",
+      "note": "MarketScreener's consensus is Hold from 13 analysts with a A$62.47 average, about 15% below the A$73.93 price; only the A$80 high sits above the price. RBC began coverage at Outperform in mid-December 2026, while Macquarie and Ord Minnett are at Sell.",
+      "sources": [
+        {
+          "name": "MarketScreener",
+          "url": "https://marketscreener.com/quote/stock/ASX-LIMITED-6491363/consensus"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://tradingview.com/symbols/ASX-ASX/forecast"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/AU:ASX/forecast"
+        }
+      ]
+    },
+    "BVS": {
+      "checked": "2027-01-02",
+      "n": 6,
+      "rating": "buy",
+      "tMean": 3.37,
+      "tLow": 2.05,
+      "tHigh": 4.1,
+      "asOf": "2026-12",
+      "brokers": "Macquarie, Shaw and Partners, Canaccord Genuity, J.P. Morgan, Wilsons",
+      "note": "MarketScreener shows a Buy consensus from 6 analysts averaging A$3.37, below the A$4.12 price; the A$2.05 low looks like an older Wilsons view. TipRanks' recent calls (Macquarie Hold A$3.56, Shaw Buy A$3.80, Canaccord Buy A$3.51, late Nov-Dec 2026) average A$3.62.",
+      "sources": [
+        {
+          "name": "MarketScreener",
+          "url": "https://marketscreener.com/quote/stock/BRAVURA-SOLUTIONS-LIMITED-31781826/consensus"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:bvs/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/BVS/forecast/"
+        }
+      ]
+    },
+    "COG": {
+      "checked": "2027-01-02",
+      "n": 4,
+      "rating": "strong_buy",
+      "tMean": 2.25,
+      "tLow": 2.19,
+      "tHigh": 2.32,
+      "asOf": "2026-11",
+      "brokers": "Bell Potter, Shaw and Partners, Morgans, Ord Minnett",
+      "note": "All four covering brokers rate COG a Buy after lifting their targets in early November 2026. Their targets average A$2.25, about 40% above the current price.",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/AU:COG/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/COG/forecast/"
+        }
+      ]
+    },
+    "TWE": {
+      "checked": "2027-01-02",
+      "n": 9,
+      "rating": "buy",
+      "tMean": 6.33,
+      "tLow": 5.5,
+      "tHigh": 7.21,
+      "asOf": "2026-10",
+      "brokers": "UBS, Macquarie, Jarden, Citi, Morgan Stanley, Jefferies",
+      "note": "TradingView shows a Buy consensus with 9 targets averaging A$6.33, below the A$6.76 price; S&P Global (StockAnalysis) gives a similar A$6.35. The newest calls are from October 2026 and split between Buy (UBS, Citi) and Hold (Macquarie, Jarden).",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-TWE/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/TWE/forecast/"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:twe/forecast"
+        }
+      ]
+    },
+    "GL1": {
+      "checked": "2027-01-02",
+      "n": 3,
+      "rating": "buy",
+      "tMean": 1.25,
+      "tLow": 0.85,
+      "tHigh": 1.75,
+      "asOf": "2026-12",
+      "brokers": "Macquarie, Shaw and Partners, Ord Minnett",
+      "note": "Three brokers cover the stock: Shaw and Partners Buy A$1.75 and Ord Minnett Buy A$0.85 (both Sep 2026), and Macquarie Hold A$1.15 (Dec 2026); the A$1.25 mean is their simple average. Ord Minnett's target is now below the share price, and StockAnalysis counts only 2 analysts (A$1.30 average).",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/GL1/forecast/"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:gl1/forecast"
+        }
+      ]
+    },
+    "IAG": {
+      "checked": "2027-01-02",
+      "n": 9,
+      "rating": "buy",
+      "tMean": 8.58,
+      "tLow": 7.75,
+      "tHigh": 10.1,
+      "asOf": "2026-11",
+      "brokers": "Jefferies, RBC Capital, Macquarie, Citi, UBS, Jarden",
+      "note": "TradingView shows a Buy consensus with 9 targets averaging A$8.58, below the A$9.46 price. TipRanks' recent calls from Oct-Nov 2026 split 3 Buy and 3 Hold, with Jefferies highest at A$10.10.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-IAG/forecast"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:iag/forecast"
+        }
+      ]
+    },
+    "SUN": {
+      "checked": "2027-01-02",
+      "n": 10,
+      "rating": "hold",
+      "tMean": 20.52,
+      "tLow": 19.1,
+      "tHigh": 23.0,
+      "asOf": "2026-11",
+      "brokers": "Jefferies, RBC Capital, Macquarie, Ord Minnett, Citi, Morgans, UBS, Jarden",
+      "note": "TradingView shows a Neutral consensus with 10 targets averaging A$20.52, slightly below the A$21.61 price. Most recent calls are Hold; RBC (A$23.00), Macquarie and UBS are at Buy.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://www.tradingview.com/symbols/ASX-SUN/forecast"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:sun/forecast"
+        }
+      ]
+    },
+    "ALI": {
+      "checked": "2027-01-02",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "This is a listed investment company and no broker coverage was found. TipRanks only shows AI-model targets, and Stockopedia and MarketScreener show no analyst consensus.",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/AU:ALI"
+        },
+        {
+          "name": "Stockopedia",
+          "url": "https://www.stockopedia.com/share-prices/argo-global-listed-infrastructure-ASX:ALI"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://www.marketscreener.com/quote/stock/ARGO-GLOBAL-LISTED-INFRAS-22480423/"
+        }
+      ]
+    },
+    "AMI": {
+      "checked": "2027-01-02",
+      "n": 5,
+      "rating": "strong_buy",
+      "tMean": 0.564,
+      "tLow": 0.55,
+      "tHigh": 0.58,
+      "asOf": "2026-12",
+      "brokers": "Jefferies, Macquarie, Ord Minnett, Shaw and Partners, MA Financial",
+      "note": "All five brokers rate Buy, with the latest notes from Jefferies and Macquarie in December 2026. The mean is the average of the five listed targets (StockAnalysis rounds it to A$0.57), and the shares are just below the bottom of the range.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/AMI/forecast/"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/ASX-AMI/forecast"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://uk.marketscreener.com/quote/stock/AURELIA-METALS-LIMITED-16617764/consensus/"
+        }
+      ]
+    },
+    "CGS": {
+      "checked": "2027-01-02",
+      "n": 3,
+      "rating": "strong_buy",
+      "tMean": 4.27,
+      "tLow": 4.05,
+      "tHigh": 4.61,
+      "asOf": "2026-12",
+      "brokers": "Morgans, Canaccord Genuity, Bell Potter",
+      "note": "All three brokers rate Buy, and Morgans raised its target to A$4.61 in December 2026. An older S&P consensus on StockAnalysis showed four analysts averaging A$4.50 with a A$5.80 high.",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:cgs/forecast"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/CGS/forecast/"
+        }
+      ]
+    },
     "ACL": {
-      "checked": "2026-11-19",
+      "checked": "2027-01-02",
       "n": 7,
       "rating": "hold",
       "tMean": 2.95,
       "tLow": 2.4,
       "tHigh": 3.65,
       "asOf": "2026-10",
-      "brokers": "Macquarie, Ord Minnett, Canaccord Genuity, RBC Capital",
-      "note": "The shares have rallied above most broker targets; MarketScreener's consensus is Hold with an average target near A$2.95, and Macquarie was Neutral at A$2.90 in late October 2026. TradingView shows a more bullish average of about A$3.50, but MarketScreener's current figures were used.",
+      "brokers": "Ord Minnett, Macquarie, RBC Capital, Goldman Sachs, Canaccord Genuity",
+      "note": "S&P Global consensus (StockAnalysis) is Hold from 7 analysts averaging A$2.95, and FNArena's current page also shows A$2.95, well below the A$3.57 share price; latest moves were Ord Minnett, Macquarie and RBC holds in late Oct 2026. TradingView's US and India pages disagree (Buy at A$3.50 vs Neutral at A$2.78), so they were not used.",
       "sources": [
         {
-          "name": "MarketScreener",
-          "url": "https://uk.marketscreener.com/quote/stock/AUSTRALIAN-CLINICAL-LABS--122418975/consensus/"
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/ACL/forecast/"
         },
         {
           "name": "FNArena",
-          "url": "https://www.fnarena.com/index.php/analysis-data/consensus-forecasts/stock-analysis/?code=ACL"
+          "url": "https://www.fnarena.com/stock-price-analysis/healthcare-services/ACL"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/AU:ACL/forecast"
         },
         {
           "name": "TradingView",
@@ -153,23 +407,31 @@
       ]
     },
     "HCW": {
-      "checked": "2026-12-05",
-      "n": 4,
-      "rating": "hold",
-      "tMean": 0.98,
-      "tLow": 0.85,
+      "checked": "2027-01-02",
+      "n": 5,
+      "rating": "buy",
+      "tMean": 0.92,
+      "tLow": 0.75,
       "tHigh": 1.1,
-      "asOf": "2026-12",
-      "brokers": "Macquarie, Morgans",
-      "note": "TradingView shows a Neutral consensus from 4 analysts over the past 3 months, with targets of A$0.85 to A$1.10. Macquarie recently raised its target to A$1.10.",
+      "asOf": "2026-10",
+      "brokers": "Macquarie, Bell Potter, Morgan Stanley, Jefferies, Morgans",
+      "note": "Four of the five brokers TipRanks lists rate it Buy (Macquarie raised to A$1.10 in Oct 2026); Morgan Stanley is Underweight at A$0.75. Their targets average A$0.92, and FNArena shows a A$0.90 consensus. The previous entry had Hold, but current sources lean Buy.",
       "sources": [
         {
-          "name": "TradingView",
-          "url": "https://in.tradingview.com/symbols/ASX-HCW/forecast"
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:hcw/forecast"
         },
         {
-          "name": "TradingView (overview)",
-          "url": "https://www.tradingview.com/symbols/ASX-HCW/"
+          "name": "FNArena",
+          "url": "https://fnarena.com/stock-price-analysis/reits/HCW"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/HCW/forecast/"
+        },
+        {
+          "name": "TradingView (India)",
+          "url": "https://in.tradingview.com/symbols/ASX-HCW/forecast"
         }
       ]
     },
@@ -232,48 +494,40 @@
       ]
     },
     "MEI": {
-      "checked": "2026-11-27",
-      "n": 4,
+      "checked": "2027-01-02",
+      "n": 2,
       "rating": "buy",
-      "tMean": 0.28,
-      "tLow": 0.23,
-      "tHigh": 0.4,
-      "asOf": "2026-10",
-      "brokers": "Macquarie, Canaccord Genuity, Ord Minnett, Bell Potter",
-      "note": "Targets vary by site: TradingView averages 0.28, FNArena 0.34. Macquarie (0.43) and Canaccord (0.45) are the most bullish.",
+      "tMean": 0.34,
+      "tLow": 0.25,
+      "tHigh": 0.43,
+      "asOf": "2026-11",
+      "brokers": "Ord Minnett, Macquarie, Canaccord Genuity",
+      "note": "TipRanks' three-month consensus is Moderate Buy from Macquarie (Buy, A$0.43) and Ord Minnett (Hold, A$0.25). Canaccord's Buy at A$0.45 from August 2026 is outside that window, and S&P data on StockAnalysis shows a lower Hold consensus of about A$0.25.",
       "sources": [
         {
-          "name": "TradingView",
-          "url": "https://www.tradingview.com/symbols/ASX-MEI/forecast"
-        },
-        {
-          "name": "FNArena",
-          "url": "https://www.fnarena.com/index.php/analysis-data/consensus-forecasts/stock-analysis/?code=MEI"
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/AU:MEI/forecast"
         },
         {
           "name": "StockAnalysis",
           "url": "https://stockanalysis.com/quote/asx/MEI/forecast/"
-        },
-        {
-          "name": "Motley Fool AU",
-          "url": "https://www.fool.com.au/2026/07/28/macquarie-says-this-asx-rare-earths-company-could-jump-140/"
         }
       ]
     },
     "PWH": {
-      "checked": "2026-12-12",
+      "checked": "2027-01-02",
       "n": 9,
       "rating": "buy",
-      "tMean": 12.11,
+      "tMean": 12.13,
       "tLow": 9.8,
       "tHigh": 13.2,
-      "asOf": "2026-10",
+      "asOf": "2026-11",
       "brokers": "Morgans, MA Financial, Canaccord Genuity, UBS, Bell Potter, Morgan Stanley, Jarden, Goldman Sachs",
-      "note": "MarketScreener's consensus is Outperform from nine analysts, with an average of A$12.11. The split is close: in October 2026, Morgans, MA Financial and Canaccord rated Buy while UBS and Bell Potter rated Hold. The share price is now above the average target.",
+      "note": "S&P Global's consensus is Buy from nine analysts, last updated in November 2026. The split is close: Morgans, MA Financial and Canaccord rate Buy, while UBS and Bell Potter rate Hold. The stock trades above the average target.",
       "sources": [
         {
-          "name": "MarketScreener",
-          "url": "https://ca.marketscreener.com/quote/stock/PWR-HOLDINGS-LIMITED-24827087/consensus/"
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/asx/PWH/forecast/"
         },
         {
           "name": "TipRanks",
@@ -404,7 +658,7 @@
       ]
     },
     "XRF": {
-      "checked": "2026-12-12",
+      "checked": "2027-01-02",
       "n": 2,
       "rating": "strong_buy",
       "tMean": 2.31,
@@ -412,7 +666,7 @@
       "tHigh": 2.37,
       "asOf": "2026-11",
       "brokers": "BMO Capital, Canaccord Genuity",
-      "note": "S&P Global data on StockAnalysis puts both analysts at Strong Buy in November 2026, and TipRanks lists both firms as Buy. BMO started coverage at A$2.25 in November. The share price is already at the low end of the target range.",
+      "note": "S&P Global's consensus is Strong Buy from two analysts. BMO started coverage at Buy with A$2.25 in November 2026, and Canaccord's Buy at A$2.30 dates from February 2026. The share price is near the bottom of the range.",
       "sources": [
         {
           "name": "StockAnalysis",
@@ -421,10 +675,6 @@
         {
           "name": "TipRanks",
           "url": "https://www.tipranks.com/stocks/au:xrf/forecast"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://in.tradingview.com/symbols/ASX-XRF/forecast"
         }
       ]
     },
@@ -638,40 +888,52 @@
       ]
     },
     "SHA": {
-      "checked": "2026-12-05",
+      "checked": "2027-01-02",
       "n": 5,
       "rating": "strong_buy",
-      "tMean": 9.06,
-      "tLow": 8.25,
+      "tMean": 9.24,
+      "tLow": 8.8,
       "tHigh": 9.8,
       "asOf": "2026-10",
-      "brokers": "Morgans",
-      "note": "S&P Global consensus via StockAnalysis is Strong Buy from 5 analysts. Morgans reiterated Buy and lifted its target to A$9.06 on 30 Oct 2026.",
+      "brokers": "Ord Minnett, Shaw and Partners, Morgans, MA Financial",
+      "note": "TradingView rates it Strong Buy from 5 analysts with targets averaging A$9.24 (A$8.80-9.80). All brokers named on TipRanks reaffirmed Buy in October 2026.",
       "sources": [
         {
-          "name": "StockAnalysis",
-          "url": "https://stockanalysis.com/quote/asx/SHA/forecast/"
+          "name": "TradingView (India)",
+          "url": "https://in.tradingview.com/symbols/ASX-SHA/forecast"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:sha/forecast"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://au.investing.com/equities/shape-australia-consensus-estimates"
         }
       ]
     },
     "SOL": {
-      "checked": "2026-12-05",
+      "checked": "2027-01-02",
       "n": 2,
       "rating": "underperform",
       "tMean": 41.25,
       "tLow": 38.5,
       "tHigh": 44.0,
-      "asOf": "2026-12",
-      "brokers": "Jefferies, Jarden",
-      "note": "MarketScreener's consensus is Underperform from 2 analysts, averaging about 16% below the A$48.91 price. TradingView confirms 2 ratings in the past 3 months but only one target (A$43.15).",
+      "asOf": "2026-10",
+      "brokers": "Morgans",
+      "note": "MarketScreener's consensus is Underperform from two analysts averaging A$41.25, about 16% below the price. The only named view is Morgans at Hold with A$44, last reiterated in October 2026.",
       "sources": [
         {
           "name": "MarketScreener",
           "url": "https://www.marketscreener.com/quote/stock/WASHINGTON-H-SOUL-PATTIN-6492057/consensus/"
         },
         {
-          "name": "TradingView",
-          "url": "https://in.tradingview.com/symbols/ASX-SOL/forecast"
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/au:sol/forecast"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com.au/news/dividend-stocks/soul-patts-asxsol-what-does-one-brokers-hold-view-mean-for-the-2027-watchlist"
         }
       ]
     },
@@ -693,44 +955,44 @@
       ]
     },
     "MSV": {
-      "checked": "2026-12-12",
-      "n": 2,
+      "checked": "2027-01-02",
+      "n": 1,
       "rating": "buy",
-      "tMean": 0.89,
-      "tLow": 0.8,
-      "tHigh": 0.98,
+      "tMean": 0.8,
+      "tLow": null,
+      "tHigh": null,
       "asOf": "2026-10",
-      "brokers": "Morgans (second analyst not named)",
-      "note": "TradingView shows two current targets averaging A$0.89 (0.80 to 0.98). The only broker named is Morgans, which moved to Buy with a A$0.80 target in October 2026. TipRanks and Investing.com list only that single A$0.80 view.",
+      "brokers": "Morgans",
+      "note": "Morgans is the only current broker found: it upgraded to Speculative Buy with an 80c target in October 2026, and Investing.com and TipRanks each show that single view. The previous entry cited a second TradingView target (A$0.98), but that page could not be rechecked.",
       "sources": [
         {
-          "name": "TradingView",
-          "url": "https://www.tradingview.com/symbols/ASX-MSV/forecast"
-        },
-        {
-          "name": "TipRanks",
-          "url": "https://www.tipranks.com/stocks/au:msv/forecast"
+          "name": "Motley Fool AU",
+          "url": "https://www.fool.com.au/2026/10/22/a-leading-broker-just-upgraded-these-3-asx-shares/"
         },
         {
           "name": "Investing.com",
-          "url": "https://au.investing.com/equities/drill-torque-ltd-consensus-estimates"
+          "url": "https://www.investing.com/equities/drill-torque-ltd-consensus-estimates"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://il.tipranks.com/stocks/au:msv/forecast"
         }
       ]
     },
     "AVH": {
-      "checked": "2026-12-12",
+      "checked": "2027-01-02",
       "n": 3,
       "rating": "buy",
       "tMean": 5.65,
       "tLow": 5.0,
       "tHigh": null,
       "asOf": "2026-11",
-      "brokers": "Canaccord Genuity, Morgans, Bell Potter",
-      "note": "FNArena tracks three ASX brokers with an average target of A$5.65. Canaccord has a Buy at A$5.92 and Bell Potter is also positive, while Morgans moved up from Sell to Hold at A$5.00 in November 2026. TradingView shows a 6.10 figure from 7 analysts but no currency or range, so it was not used.",
+      "brokers": "Canaccord Genuity, Bell Potter, Morgans",
+      "note": "FNArena's three brokers average A$5.65. Canaccord (Buy, A$5.92) and Bell Potter are positive, and Morgans upgraded to Hold at A$5.00 in November 2026. There were no December updates, and the A$6.03 share price is above every visible target.",
       "sources": [
         {
           "name": "FNArena",
-          "url": "https://fnarena.com/stock-price-analysis/pharmaceuticals-biotech-lifesciences/AVH"
+          "url": "https://fnarena.com/index.php/analysis-data/consensus-forecasts/stock-analysis/?code=AVH"
         },
         {
           "name": "TradingView",
@@ -739,23 +1001,23 @@
       ]
     },
     "CPU": {
-      "checked": "2026-12-12",
+      "checked": "2027-01-02",
       "n": 5,
       "rating": "hold",
-      "tMean": 43.24,
+      "tMean": 43.81,
       "tLow": 37.0,
-      "tHigh": 46.0,
-      "asOf": "2026-11",
-      "brokers": "Macquarie, UBS, Ord Minnett, Jarden, Citi",
-      "note": "Five brokers updated in November 2026: four rate Hold and Jarden rates Sell, with targets between A$37 and A$46. The share price is above every target. MarketScreener and StockAnalysis also show a Hold consensus from about 10 analysts.",
+      "tHigh": 47.0,
+      "asOf": "2026-12",
+      "brokers": "Macquarie, UBS, Ord Minnett, Citi, Jarden",
+      "note": "Four brokers rate Hold and Jarden rates Underweight at A$37. FNArena shows Ord Minnett's target at A$47 in December 2026, and its four main brokers average A$45.51. At A$51.47, the shares are above every target.",
       "sources": [
+        {
+          "name": "FNArena",
+          "url": "https://fnarena.com/stock-price-analysis/sector/CPU"
+        },
         {
           "name": "TipRanks",
           "url": "https://www.tipranks.com/stocks/au:cpu/forecast"
-        },
-        {
-          "name": "MarketScreener",
-          "url": "https://ca.marketscreener.com/quote/stock/COMPUTERSHARE-LIMITED-6491396/consensus/"
         },
         {
           "name": "StockAnalysis",
@@ -764,7 +1026,7 @@
       ]
     },
     "DTL": {
-      "checked": "2026-12-12",
+      "checked": "2027-01-02",
       "n": 7,
       "rating": "hold",
       "tMean": 13.78,
@@ -772,7 +1034,7 @@
       "tHigh": 15.5,
       "asOf": "2026-11",
       "brokers": "Morgan Stanley, UBS, Jarden, Goldman Sachs, Morgans, Macquarie, Canaccord Genuity",
-      "note": "Six of the seven brokers rate Hold and Macquarie rates Sell. Targets were raised in October and November 2026, but the stock is still above the highest one (A$15.50).",
+      "note": "Six brokers rate Hold and Macquarie rates Sell, and the latest updates are from late November 2026. At A$18.27, the shares are well above the highest target of A$15.50.",
       "sources": [
         {
           "name": "TipRanks",
@@ -785,15 +1047,14 @@
       ]
     },
     "GNG": {
-      "checked": "2026-12-12",
-      "n": 1,
-      "rating": "buy",
-      "tMean": 5.85,
+      "checked": "2027-01-02",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "brokers": null,
-      "note": "Investing.com shows a single analyst at Buy with a A$5.85 target, which is well below the share price, but gives no date or broker name. TradingView shows one undated A$8.00 target instead, and TipRanks lists no human analysts.",
+      "note": "No current broker view found. The only figures are an undated Investing.com Buy at A$5.85 and a Euroz Hartleys Buy at A$4.20 from November 2025, both far below the A$8.69 price and very likely stale; TipRanks shows only AI-model targets.",
       "sources": [
         {
           "name": "Investing.com",
@@ -805,7 +1066,11 @@
         },
         {
           "name": "TipRanks",
-          "url": "https://www.tipranks.com/stocks/au:gng/forecast"
+          "url": "https://www.tipranks.com/stocks/AU:GNG/forecast"
+        },
+        {
+          "name": "Tiger Brokers",
+          "url": "https://www.itiger.com/news/2585390644"
         }
       ]
     },
